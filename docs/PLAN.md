@@ -161,7 +161,16 @@ Design: [`ARCHITECTURE.md`](ARCHITECTURE.md). Rules: [`../CLAUDE.md`](../CLAUDE.
   sculpting inside the selection and sewing terrain seams, aiming lights at a point, hiding /
   visgroups for every object kind, moving objects together with brushes, the Transform dialog
   on objects, remembered curve settings per shape, texture favourites and recently used. Put
-  to the user as numbered questions first (2026-11-30); answers to be recorded here.
+  to the user as numbered questions first (2026-11-30). **Answered so far:** 1 two releases
+  (selecting and handles first, then the rest); 7 Hammer's Sew, a menu command run by hand
+  (undoable); 9 hiding and visgroups for every kind of object; 10 hidden things still show in
+  renders and the bake (already decided before); 11 mixed selections move, clone, delete and
+  transform together (Hammer's way); 12 the Transform dialog on objects (move; rotate what
+  has a direction; scale sizes primitives and props, spreads the rest about the pivot); 13
+  **no** remembered curve settings: defaults every time; 14 texture favourites / recently
+  used: not now, maybe later; 15 (terrain faces with more than 4 corners, align to slope,
+  pyramid primitive, spiral stairs' centre column, curves editable after turning) need more
+  discussion. Questions 2, 3, 4, 5, 6 and 8 were unclear: asked again in plain words.
 - **Review fixes (2026-11-20), merged into `main`** (fast-forward from
   `fix/review-findings` after the user's go-ahead; no new version, so only "Latest build"
   is refreshed): version releases are
