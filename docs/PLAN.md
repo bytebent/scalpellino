@@ -1744,12 +1744,12 @@ a combination and a non-blocking Multi-Replicate window (v0.9.3).
          everything), murky_water (brown, with fog), ground (a lit grass or earth texture),
          clouds. They may be removed later.
      15. **One release** (v0.13.0), not three.
-9. **Editing batch (milestone 14, agreed 2026-11-30)** — the parked editing extras that
-   matter in daily work (see Current status); discussed with the user first.
 7. **Camera effects — dropped (the user, 2026-11-27):** "we don't need camera effects"
    (dithering, palette, bloom and similar). Not to be built or suggested.
 8. **Export — dropped for now (the user, 2026-11-27):** no `.glb` export; "we might change
    this in the far future". Godot not a goal.
+9. **Editing batch (milestone 14, agreed 2026-11-30)** — the parked editing extras that
+   matter in daily work (see Current status); discussed with the user first.
 - **Later / maybe:** a ray-tracing renderer (Bryce look; real reflections and bending
   glass), `.wad` textures, Lua generators, texture tags.
 
