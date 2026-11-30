@@ -155,8 +155,13 @@ Design: [`ARCHITECTURE.md`](ARCHITECTURE.md). Rules: [`../CLAUDE.md`](../CLAUDE.
   decided without asking" under Open questions. Released (CI green). Milestone 13 is done;
   the user liked it (2026-11-27). Next: camera effects (lowest priority), discussed with the
   user first. **2026-11-27: the user dropped camera effects and the `.glb` export** (Roadmap
-  items 7 and 8); the roadmap's planned milestones are all done. Next: the user is choosing
-  among the "later / maybe" and parked items.
+  items 7 and 8); the roadmap's planned milestones are all done.
+- **Next (agreed 2026-11-30, the user: "makes sense"): an editing batch, milestone 14**
+  (v0.14.0): box selection of vertices and terrain points, edge handles, corner handles in 3D,
+  sculpting inside the selection and sewing terrain seams, aiming lights at a point, hiding /
+  visgroups for every object kind, moving objects together with brushes, the Transform dialog
+  on objects, remembered curve settings per shape, texture favourites and recently used. Put
+  to the user as numbered questions first (2026-11-30); answers to be recorded here.
 - **Review fixes (2026-11-20), merged into `main`** (fast-forward from
   `fix/review-findings` after the user's go-ahead; no new version, so only "Latest build"
   is refreshed): version releases are
@@ -1739,6 +1744,8 @@ a combination and a non-blocking Multi-Replicate window (v0.9.3).
          everything), murky_water (brown, with fog), ground (a lit grass or earth texture),
          clouds. They may be removed later.
      15. **One release** (v0.13.0), not three.
+9. **Editing batch (milestone 14, agreed 2026-11-30)** — the parked editing extras that
+   matter in daily work (see Current status); discussed with the user first.
 7. **Camera effects — dropped (the user, 2026-11-27):** "we don't need camera effects"
    (dithering, palette, bloom and similar). Not to be built or suggested.
 8. **Export — dropped for now (the user, 2026-11-27):** no `.glb` export; "we might change

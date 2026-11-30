@@ -4,6 +4,10 @@ What was done, step by step, newest first. Recent work lives here; when this fil
 long, move the oldest entries to [`LOG-archive.md`](LOG-archive.md) (newest first there
 too). Status, plan and open questions are in [`PLAN.md`](PLAN.md).
 
+### 2026-11-30 — Next: an editing batch (docs only)
+- The user agreed with the suggestion: an editing batch next (milestone 14). Numbered questions
+  put to the user; nothing built yet.
+
 ### 2026-11-27 — Camera effects and the .glb export dropped (docs only)
 - The user: no camera effects; no `.glb` export ("we might change this in the far future").
   Roadmap items 7 and 8 and ARCHITECTURE's milestones 14 and 15 marked dropped. The user asked
